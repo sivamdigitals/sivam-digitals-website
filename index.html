@@ -6,7 +6,7 @@
 <meta name="description" content="Premium photo frames and photography services by SIVAM DIGITALS.">
 <style>
 :root{--bg:#10100f;--panel:#191816;--gold:#c9a765;--ivory:#f4efe5;--muted:#b9b1a3;--line:#39342b}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ivory);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;max-width:100%;overflow-x:hidden;background:var(--bg);color:var(--ivory);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
 a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
 header{position:sticky;top:0;z-index:5;background:#10100fee;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
 .nav{display:flex;align-items:center;justify-content:space-between;padding:17px 0;gap:18px}.brand{font-family:Georgia,serif;color:var(--gold);font-size:23px;letter-spacing:2px;font-weight:bold}
@@ -16,7 +16,7 @@ nav{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:#e6dfd2}nav a:hove
 .hero-in{padding:90px 0;max-width:700px}.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:bold}
 h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:normal;line-height:1.15}h1{font-size:clamp(42px,7vw,76px);margin:18px 0}h2{font-size:clamp(32px,4vw,48px);margin:0 0 15px}h3{font-size:24px;margin:12px 0}
 p{color:var(--muted)}.btn{display:inline-block;padding:12px 20px;border:1px solid var(--gold);color:var(--gold);margin:8px 8px 0 0;font-size:13px;letter-spacing:1px}.btn.primary{background:var(--gold);color:#15120c}
-section{padding:78px 0;border-bottom:1px solid #29251f}.center{text-align:center}.lead{max-width:720px;margin:0 auto 30px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+section{padding:78px 0;border-bottom:1px solid #29251f}.center{text-align:center}.lead{max-width:720px;margin:0 auto 30px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.grid>*{min-width:0}.card img{max-width:100%}
 .card{background:var(--panel);border:1px solid var(--line);padding:23px}.card img{width:100%;height:190px;object-fit:cover;display:block;margin-bottom:16px}.tag{font-size:11px;letter-spacing:2px;color:var(--gold)}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.photo{width:100%;height:390px;object-fit:cover;border:1px solid var(--line)}
 ul.clean{padding-left:18px;color:var(--muted)}.price{font-family:Georgia,serif;font-size:27px;color:var(--gold)}
@@ -24,8 +24,8 @@ form{display:grid;gap:12px}.fields{display:grid;grid-template-columns:1fr 1fr;ga
 input,select,textarea{width:100%;padding:13px;background:#111;color:var(--ivory);border:1px solid #514735;border-radius:0;font:inherit}textarea{min-height:110px}
 button{cursor:pointer}.note{font-size:12px;color:#9f9789}.sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}.size{padding:9px;text-align:center;border:1px solid var(--line);background:#151412;color:var(--ivory);font-size:13px}
 footer{padding:35px 0;text-align:center;color:var(--muted)}.goldline{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:25px 0}
-@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.photo{height:280px}nav{display:none;position:absolute;top:65px;left:0;right:0;background:#111;padding:18px;flex-direction:column}.menu{display:block}nav.open{display:flex}.sizes{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:480px){.grid,.fields{grid-template-columns:1fr}.hero{min-height:500px}.hero-in{padding:65px 0}.brand{font-size:19px}}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.photo{height:280px}nav{display:none;position:absolute;top:65px;left:0;right:0;background:#111;padding:18px;flex-direction:column}.menu{display:block}nav.open{display:flex}.sizes{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.grid,.fields{grid-template-columns:1fr}.hero{min-height:500px}.hero-in{padding:65px 0}.brand{font-size:19px}}
 </style>
 </head>
 <body>
@@ -38,7 +38,7 @@ footer{padding:35px 0;text-align:center;color:var(--muted)}.goldline{height:1px;
 <section id="frames"><div class="wrap"><div class="center"><div class="eyebrow">THE FRAME COLLECTION</div><h2>Frame your favourite moments.</h2><p class="lead">Select a size and finish, then send your photo-frame enquiry. Prices can be added once your final price list is available.</p></div><div class="grid">
 <div class="card"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=80" alt="Wall photo frames"><div class="tag">CUSTOM PHOTO FRAMES</div><h3>Made for your memories</h3><p>Multiple sizes and finishes for home, gifting and special occasions.</p></div>
 <div class="card"><img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=900&q=80" alt="Printed photographs"><div class="tag">PHOTO PRINTS</div><h3>Your photo, beautifully printed</h3><p>Share your preferred image and frame requirements with us.</p></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1507643179773-055f201f5ced?auto=format&fit=crop&w=900&q=80" alt="Framed art"><div class="tag">GIFTING</div><h3>A thoughtful keepsake</h3><p>Create a personal gift for birthdays, anniversaries and celebrations.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=80" alt="Framed art"><div class="tag">GIFTING</div><h3>A thoughtful keepsake</h3><p>Create a personal gift for birthdays, anniversaries and celebrations.</p></div>
 </div><h3 class="center" style="margin-top:35px">Available Frame Sizes (inches)</h3><div class="sizes" id="sizeList"></div>
 <div class="card"><h3>Request a Photo Frame</h3><form id="frameForm"><div class="fields"><input name="name" placeholder="Your name" required><input name="phone" placeholder="Mobile number" required></div><div class="fields"><select name="size" id="frameSize" required><option value="">Choose frame size</option></select><select name="finish"><option value="">Choose finish (optional)</option><option>Black</option><option>White</option><option>Wood finish</option><option>Gold</option><option>Please suggest</option></select></div><div class="fields"><input name="quantity" type="number" min="1" value="1" placeholder="Quantity"><input name="photo" type="file" accept="image/*"></div><textarea name="details" placeholder="Additional requirements"></textarea><button class="btn primary" type="submit">SEND FRAME ENQUIRY</button><div class="note">Photo file is not automatically uploaded by this demo. Attach/send the image separately in WhatsApp after the enquiry opens.</div></form></div></div></section>
 <section id="services"><div class="wrap"><div class="center"><div class="eyebrow">PHOTOGRAPHY SERVICES</div><h2>Stories worth remembering.</h2><p class="lead">Photography coverage for life's milestones and celebrations. Dates and availability are confirmed personally.</p></div><div class="grid">
